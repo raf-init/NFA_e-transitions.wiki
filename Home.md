@@ -6,6 +6,7 @@ The following NFA without e transitions was used as an example:
 ![Screenshot 2020-06-07 at 7 05 23 PM](https://user-images.githubusercontent.com/32577771/83974189-1372d200-a8f4-11ea-87e5-af0775b3efc5.png)
 
 The following NFA with e transitions was used as an example:
+![Screenshot 2020-06-07 at 7 32 36 PM](https://user-images.githubusercontent.com/32577771/83974399-bb3ccf80-a8f5-11ea-90a6-a42d81f4fec9.png)
 
 
 The following steps explain the algorithm's function:
